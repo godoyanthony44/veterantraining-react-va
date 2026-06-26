@@ -1,0 +1,11 @@
+{
+  "homepage": "https://godoyanthony44.github.io/veterantraining-react-va",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "audit": "npm run build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  }
+}
