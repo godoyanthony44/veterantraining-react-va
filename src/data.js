@@ -209,6 +209,7 @@ export const resources = [
 export const faqs = [
  ['Are these courses treatment?','No. These courses are self-help education and skill-building tools. They can complement care from VA clinicians but do not replace professional treatment.'],
  ['Can family members use the courses?','Yes. Many courses are written for Veterans, family members, caregivers, and other supporters.'],
- ['Do I need to sign in?','The MVP uses browser-based progress tracking. A future VA implementation could connect to approved VA identity and data systems.'],
- ['Are courses accessible?','The React MVP is structured for Section 508 and WCAG AA: semantic headings, keyboard navigation, skip links, captions/transcripts, and visible focus states.']
+ ['Do I need to sign in?','This prototype uses browser-based progress tracking for demonstration only. A production implementation will follow VA identity and data system requirements.'],
+ ['Is this a final product?','No. This is a representative proof-of-concept only. The final deliverable will be production-ready HTML5 files using VA-provided branding, VA Design System–aligned components, and EWIS-ready packaging for VA dev-server testing and posting.'],
+ ['Are courses accessible?','This prototype is structured for Section 508 and WCAG AA: semantic headings, keyboard navigation, skip links, captions/transcripts, and visible focus states. Pre-production QA will include axe scan, zoom/reflow at 400%, and screen reader verification. Final copy will be reviewed for 8th-grade reading level.']
 ];

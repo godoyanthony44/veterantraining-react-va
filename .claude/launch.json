@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "veteran-training",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "serve",
+        "dist",
+        "-p",
+        "5174",
+        "-s"
+      ],
+      "port": 5174
+    }
+  ]
+}
